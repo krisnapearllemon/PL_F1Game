@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d41f2a6c83b4e7f9a15e0b6c2d8f374, type: 3}
+  m_Name: VehicleResetSettings
+  m_EditorClassIdentifier: 
+  enableAutoReset: 1
+  applyToAICars: 1
+  ignoreFirstSeconds: 3
+  stuckSpeedKmh: 5
+  stuckSeconds: 3
+  ignoreStuckWhileBraking: 1
+  resetOnDirectCrash: 1
+  crashSpeedLossKmh: 70
+  crashMaxAngleDegrees: 50
+  crashIncludesOtherCars: 0
+  crashResetDelay: 1
+  flippedSeconds: 1.5
+  resetOnWrongWay: 1
+  wrongWaySeconds: 5
+  wrongWayAngleDegrees: 110
+  placeBackMeters: 5
+  clearSpaceStepMeters: 7
+  throttleHoldSeconds: 0.75
+  safePointInterval: 0.25
+  showMessages: 1

@@ -1,0 +1,259 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14e8dc0731f4228b466e9370b83b355, type: 3}
+  m_Name: CarGenerationSettings
+  m_EditorClassIdentifier: 
+  topSpeedKmh: 360
+  secondsToTopSpeed: 5
+  steeringForTurnShare:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.2
+      value: 0.11
+      inSlope: 0.575
+      outSlope: 0.575
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.4
+      value: 0.23
+      inSlope: 0.6499999
+      outSlope: 0.6499999
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6
+      value: 0.37
+      inSlope: 0.73333335
+      outSlope: 0.73333335
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.7
+      value: 0.45
+      inSlope: 0.95000005
+      outSlope: 0.95000005
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8
+      value: 0.56
+      inSlope: 1.3500003
+      outSlope: 1.3500003
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9
+      value: 0.72
+      inSlope: 2.2
+      outSlope: 2.2
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  steeringForBrakingTurnShare:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.3
+      value: 0.3
+      inSlope: 1.02
+      outSlope: 1.02
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 0.51
+      inSlope: 1.0333333
+      outSlope: 1.0333333
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6
+      value: 0.61
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.7
+      value: 0.71
+      inSlope: 1.0999999
+      outSlope: 1.0999999
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8
+      value: 0.83
+      inSlope: 1.2000002
+      outSlope: 1.2000002
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9
+      value: 0.95
+      inSlope: 0.85000014
+      outSlope: 0.85000014
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 137
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  ratedTurningFromKmh: 120
+  fullSteeringBelowKmh: 40
+  cars:
+  - colourName: Light Blue
+    generation: 1
+    paintId: LightBlue
+    traction: 3
+    acceleration: 3
+    braking: 3
+    handling: 2
+  - colourName: Pearl White
+    generation: 2
+    paintId: White
+    traction: 5
+    acceleration: 4
+    braking: 5
+    handling: 4
+  - colourName: Green
+    generation: 2
+    paintId: Green
+    traction: 5
+    acceleration: 5
+    braking: 5
+    handling: 4
+  - colourName: Orange
+    generation: 3
+    paintId: Papaya
+    traction: 6
+    acceleration: 6
+    braking: 6
+    handling: 7
+  - colourName: Silver
+    generation: 3
+    paintId: Silver
+    traction: 7
+    acceleration: 6
+    braking: 7
+    handling: 6
+  - colourName: Blue
+    generation: 4
+    paintId: Blue
+    traction: 9
+    acceleration: 8
+    braking: 7
+    handling: 8
+  - colourName: Red
+    generation: 4
+    paintId: Scarlet
+    traction: 8
+    acceleration: 8
+    braking: 8
+    handling: 9
+  - colourName: Black
+    generation: 4
+    paintId: Azure
+    traction: 9
+    acceleration: 9
+    braking: 8
+    handling: 8
+  applyToAICars: 0
+  accelerationShape:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1.35
+      inSlope: -0.7
+      outSlope: -0.7
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0.65
+      inSlope: -0.7
+      outSlope: -0.7
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  throttleRampSeconds: 0.15
+  compensateLosses: 1
+  maxLossCompensation: 6
