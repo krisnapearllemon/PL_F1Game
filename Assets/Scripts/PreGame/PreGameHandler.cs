@@ -1,21 +1,21 @@
 using UnityEngine;
+using UnityEngine.UI;
 using System.Collections;
 
 public class PreGameHandler : MonoBehaviour
 {
 
-    [SerializeField] private RectTransform fill;
-    [SerializeField] private float maxFillWidth = 420f;
+    [Tooltip("Coloured part of the loading bar (Image Type: Filled, Horizontal). It is revealed from left to right.")]
+    [SerializeField] private Image fill;
+    [Tooltip("Where the bar starts and ends inside the fill picture (0 = left edge, 1 = right edge).")]
+    [SerializeField] private Vector2 fillRange = new Vector2(0.045f, 0.957f);
     [SerializeField] private GameObject loadingBarPanel;
 
     public void SetProgress(float progress)
     {
         progress = Mathf.Clamp01(progress);
 
-        fill.sizeDelta = new Vector2(
-            maxFillWidth * progress,
-            fill.sizeDelta.y
-        );
+        fill.fillAmount = Mathf.Lerp(fillRange.x, fillRange.y, progress);
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

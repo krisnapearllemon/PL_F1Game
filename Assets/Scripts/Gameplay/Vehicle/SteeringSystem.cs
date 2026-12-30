@@ -34,6 +34,9 @@ public class SteeringSystem : MonoBehaviour
 
     public bool UseExternalSimulation { get; set; }
 
+    // The driver's smoothed steering, -1 (full left) to 1 (full right), without the steering assist.
+    public float SmoothedInput => _currentInput;
+
     private float _currentInput;
     private float _steeringVelocity;
     private float _targetInput;

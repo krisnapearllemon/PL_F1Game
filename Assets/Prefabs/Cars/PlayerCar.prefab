@@ -17150,6 +17150,7 @@ GameObject:
   - component: {fileID: 3247840374663776530}
   - component: {fileID: 3601270903563523820}
   - component: {fileID: 5394436518178896446}
+  - component: {fileID: 6490514972364409612}
   m_Layer: 0
   m_Name: PlayerCar
   m_TagString: Untagged
@@ -17822,6 +17823,27 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &6490514972364409612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6317130275601892748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4d77bab06780b14a9e387be07d13426, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  frontTyresPart: front_tire.010
+  leftTyre: {fileID: 4300000, guid: f16eb3d7ce3e60747aad75883f90af3b, type: 2}
+  rightTyre: {fileID: 4300000, guid: a263951dab2ab634bb801b0a9f53a912, type: 2}
+  leftCentre: {x: 0.0018569632, y: 0.0432325, z: -0.00000009126961}
+  rightCentre: {x: 0.0018569632, y: -0.0432325, z: -0.00000009126961}
+  slowAngle: 24
+  fastAngle: 14
+  fastSpeedKmh: 250
+  followSpeed: 25
 --- !u!1 &6333923294161718693
 GameObject:
   m_ObjectHideFlags: 0
