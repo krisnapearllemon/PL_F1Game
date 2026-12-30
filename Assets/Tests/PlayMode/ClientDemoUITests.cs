@@ -21,24 +21,6 @@ public class ClientDemoUITests
     }
 
     [Test]
-    public void ClientDemoMenu_BuildsEntryAndRaceButtons()
-    {
-        GameObject root = CreateObject("Client Demo Menu");
-        ClientDemoMenuController menu = root.AddComponent<ClientDemoMenuController>();
-
-        Button[] buttons = Object.FindObjectsByType<Button>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-
-        Assert.IsNotEmpty(buttons);
-        Assert.That(HasButtonLabel(buttons, "START"), Is.True);
-        Assert.That(HasButtonLabel(buttons, "QUIT"), Is.True);
-
-        menu.ShowRacePanel();
-        buttons = Object.FindObjectsByType<Button>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        Assert.That(HasButtonLabel(buttons, "START RACE"), Is.True);
-        Assert.That(HasButtonLabel(buttons, "BACK"), Is.True);
-    }
-
-    [Test]
     public void ClientDemoRacePositionTracker_RanksPlayerAgainstAiProgress()
     {
         AIRacingLine line = CreateLine();

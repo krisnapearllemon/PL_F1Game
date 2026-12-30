@@ -1,4 +1,0 @@
-Assets/TerrainDemoScene_URP/Prefabs/Details/Grass_B.prefab
-Assets/TerrainDemoScene_URP/Prefabs/Details/Grass_A.prefab
-Assets/TerrainDemoScene_URP/Prefabs/Details/Grass_C.prefab
-Assets/TerrainDemoScene_URP/Prefabs/Details/Bush_A.prefab

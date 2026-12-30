@@ -1,2 +1,0 @@
-Assets/TerrainDemoScene_URP/Prefabs/Trees/Conifer/Conifer.st
-Assets/Track02Export/Collision/Trees/Cypress_Forest_Desktop_Solid.prefab

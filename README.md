@@ -107,35 +107,27 @@ This is a **feature-rich racing simulation engine** that prioritizes physics acc
 
 ```
 Assets/
+├── Art/
+│   ├── Cars/            Player and AI: Meshes, Materials, Textures
+│   ├── Garage/          Garage shown before the race
+│   ├── Tracks/          China and Russia: Meshes, Materials, Textures, Terrain, Collision
+│   ├── Vegetation/      Trees, bushes, grass and their shaders
+│   ├── Skybox/
+│   └── UI/              Images for the pre-race screens
+├── Editor/              Android build and phone settings menus (not in the game)
+├── Prefabs/             Cars, Garage, Tracks, Vegetation
+├── Resources/           Balance settings, car paints and icons loaded by name - don't rename
+├── Scenes/              PreGame, Race_China, Race_Russia
 ├── Scripts/
-│   └── Brain/                          # Core physics and vehicle systems
-│       ├── VehiclePhysicsCoordinator.cs    # Master physics orchestrator (-100 execution order)
-│       ├── RaycastWheel.cs                 # Suspension & wheel physics
-│       ├── TractionSystem.cs               # Pacejka tire model & grip
-│       ├── DrivetrainBrakeSystem.cs        # Motor & basic braking
-│       ├── AdvancedBrakingSystem.cs        # Advanced brake logic, lockup, trail braking
-│       ├── SteeringSystem.cs               # Steering input, Ackermann, assist
-│       ├── AdvancedSteeringAssist.cs       # Traction control & oversteer/understeer correction
-│       ├── DownforceSystem.cs              # Aerodynamic forces
-│       ├── WeightTransfer.cs               # Axle load and G-force calculations
-│       ├── CameraSpeedPerception.cs        # Dynamic FOV based on speed
-│       ├── PhysicsDebugPanel.cs            # Real-time telemetry UI
-│       ├── WheelVisual.cs                  # Wheel mesh animation
-│       └── BasicMotor.cs                   # Legacy drivetrain wrapper
-│
-├── Materials/                          # Physics materials and shaders
-├── Prefabs/                            # Pre-configured vehicle setups
-├── Profiles/                           # ScriptableObject tuning profiles
-├── Scenes/                             # Game scenes
-├── Settings/                           # Project configuration
-├── Resources/                          # Runtime-loaded assets
-├── Tests/                              # Unit tests
-├── Docs/                               # Documentation
-│
-├── InputSystem_Actions.inputactions    # Input bindings configuration
-├── ProjectSettings/                    # Unity project settings
-├── Packages/                           # Project dependencies
-└── Android_Builds/                     # Android build outputs
+│   ├── Gameplay/        Vehicle, AI, Race, Camera, Controls, Settings, Debug
+│   ├── PreGame/         Car, wing and track selection
+│   ├── Rendering/       Phone quality levels and distant trees
+│   └── UI/              In-race display
+├── Settings/            CarProfiles, Input, Rendering
+├── Tests/               Automated tests (not in the game)
+└── ThirdParty/          TextMesh Pro
+Docs/                    Game brief and reference report
+Builds/                  Finished APKs (not in git)
 ```
 
 ---
@@ -164,7 +156,7 @@ Assets/
    - Wait for project to load and compile (~2-3 minutes first time)
 
 3. **Verify Setup**
-   - Open `Assets/Scenes/` and locate the main scene
+   - Open `Assets/Scenes/PreGame.unity`
    - Ensure all script references resolve (no missing components)
    - Run the scene to verify physics initialization
 

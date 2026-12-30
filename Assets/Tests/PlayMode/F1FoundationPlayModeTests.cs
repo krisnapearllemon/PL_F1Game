@@ -102,7 +102,7 @@ public class F1FoundationPlayModeTests
     [Test]
     public void AIPhysicsProfile_DisablesReverseForGridLaunch()
     {
-        VehiclePhysicsProfile profile = UnityEditor.AssetDatabase.LoadAssetAtPath<VehiclePhysicsProfile>("Assets/Profiles/AI_Profiles/F1_AI_Physics.asset");
+        VehiclePhysicsProfile profile = UnityEditor.AssetDatabase.LoadAssetAtPath<VehiclePhysicsProfile>("Assets/Settings/CarProfiles/F1_AI_Physics.asset");
 
         Assert.IsNotNull(profile);
         Assert.AreEqual(0f, profile.drivetrain.reverseMaxSpeedKmh, 0.001f);
@@ -1319,7 +1319,7 @@ public class F1FoundationPlayModeTests
     [Test]
     public void PlayerPhysicsProfile_UsesClientBuildMotorPower()
     {
-        VehiclePhysicsProfile profile = UnityEditor.AssetDatabase.LoadAssetAtPath<VehiclePhysicsProfile>("Assets/Profiles/F1_Player_Physics.asset");
+        VehiclePhysicsProfile profile = UnityEditor.AssetDatabase.LoadAssetAtPath<VehiclePhysicsProfile>("Assets/Settings/CarProfiles/F1_Player_Physics.asset");
 
         Assert.IsNotNull(profile);
         Assert.LessOrEqual(profile.drivetrain.motorForce, 100000f);
